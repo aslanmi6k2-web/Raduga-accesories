@@ -1,0 +1,152 @@
+/* Общие стили для всего сайта */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff5f8;
+    color: #4a4a4a;
+    line-height: 1.6;
+}
+
+/* Шапка сайта (Header) */
+header {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.logo h1 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.15);
+    margin-bottom: 15px;
+}
+
+/* Навигационное меню */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #6c5ce7;
+    background: #ffffff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+nav a:hover, nav a.active {
+    background: #6c5ce7;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}
+
+/* Главный контент */
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.welcome-text h2 {
+    font-size: 2rem;
+    color: #d63031;
+    margin-bottom: 10px;
+}
+
+.welcome-text p {
+    font-size: 1.1rem;
+    color: #74b9ff;
+    margin-bottom: 40px;
+    font-weight: 500;
+}
+
+/* Сетка коллекций (Блоки на главной) */
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    border: 2px solid #fdcb6e;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Заглушка вместо картинок */
+.card-image-placeholder {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    background: #ffeaa7;
+}
+
+.card:nth-child(2) .card-image-placeholder { background: #fab1a0; }
+.card:nth-child(3) .card-image-placeholder { background: #e0f7fa; }
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 1.4rem;
+    color: #2d3436;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 0.95rem;
+    color: #636e72;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #6c5ce7;
+    color: #ffffff;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+.btn:hover {
+    background: #a29bfe;
+}
+
+/* Подвал сайта (Footer) */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2d3436;
+    color: #ffffff;
+    margin-top: 60px;
+    font-size: 0.9rem;
+}
